@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+a:hover {
+    color: #2980b9;
+}
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background-color: #34495e;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    position: relative;
+    transition: all 0.3s ease;
+}
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: white;
+    transition: width 0.3s ease;
+}
+nav a:hover::after {
+    width: 100%;
+}
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.logo {
+    max-width: 350px;
+    height: auto;
+}
+
+h1 {
+    font-size: 60px;
+    margin: 20px 0 10px 0;
+    font-family: 'Edu NSW ACT Cursive', cursive;
+}
+
+.section {
+    margin-bottom: 40px;
+}
+.section h2 {
+    font-size: 50px;
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-size: 50px;
+}
+
+.article {
+    display: flex;
+    margin-bottom: 20px;
+}
+.article img {
+    width: 300px;
+    height: auto;
+    margin-right: 20px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.article img:hover {
+    transform: scale(1.05);
+}
+.article-content {
+    flex: 1;
+}
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px;
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    bottom: 0;
+    text-align: center;
+}
+
+.madeby {
+    font-size: 0.9em;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.close:hover,
+.close:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.expandable-img {
+    width: 300px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.expandable-img:hover {
+    transform: scale(1.05);
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
